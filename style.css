@@ -1,0 +1,51 @@
+.content-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.options {
+  float: left;
+  display: flex;
+  width: 800px;
+  background: #777;
+  margin: 20px 20px 20px 0;
+  padding: 10px 0;
+  justify-content: space-evenly;
+}
+
+.choice input {
+  display: none;
+}
+
+.choice span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.first span  { background-color: rgb(0, 137, 11); }   
+.second span { background-color: rgb(81, 0, 255); }    
+.third span  { background-color: rgb(0, 0, 255); }    
+.fourth span { background-color: rgb(255, 0, 0); }  
+
+.first  { order: 3; }
+.second { order: 4; }
+.third  { order: 1; }
+.fourth { order: 2; }
+
+/* Стан radio */
+.choice input:checked + span {
+  background: black;
+  color: white;
+}
+
+.content-container p {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
